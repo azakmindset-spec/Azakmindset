@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#050508;--panel:#0d0d14;--line:rgba(255,255,255,.09);--gold:#ffd21f;--red:#ff2e4d;--blue:#2e9bff;--text:#fafafa;--muted:#a7a7b3}
+:root{--bg:#0b0b13;--panel:#151522;--line:rgba(255,255,255,.09);--gold:#ffd21f;--red:#ff2e4d;--blue:#2e9bff;--text:#fafafa;--muted:#bcbcc8}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -36,7 +36,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-
 .navlinks a:hover{color:var(--gold)}
 .follow{background:var(--gold);color:#111;padding:10px 20px;border-radius:999px;font-weight:800;font-size:14px}
 .hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:130px 0 70px;text-align:center;overflow:hidden}
-.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 9s ease-in-out infinite alternate}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.40;animation:float 9s ease-in-out infinite alternate}
 .hero:before{width:560px;height:560px;background:#ff2e4d;left:-180px;top:-120px}
 .hero:after{width:560px;height:560px;background:#1463ff;right:-180px;top:-80px;animation-delay:-4s}
 @keyframes float{from{transform:translateY(0) scale(1)}to{transform:translateY(60px) scale(1.12)}}
@@ -76,7 +76,7 @@ h2{font-size:clamp(36px,6.5vw,64px);line-height:1.02;font-weight:900;font-style:
 h2 span{color:var(--gold)}
 .sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 48px;font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{border:1px solid var(--line);border-radius:26px;padding:34px 28px;background:linear-gradient(180deg,#12121c,#0a0a11);transition:.3s;position:relative;overflow:hidden}
+.card{border:1px solid var(--line);border-radius:26px;padding:34px 28px;background:linear-gradient(180deg,#1a1a2a,#10101a);transition:.3s;position:relative;overflow:hidden}
 .card:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--red),var(--gold),var(--blue));opacity:0;transition:.3s}
 .card:hover{transform:translateY(-7px);border-color:rgba(255,210,31,.5)}
 .card:hover:before{opacity:1}
@@ -104,6 +104,8 @@ details p{color:var(--muted);margin-top:11px}
 .final .wrap{position:relative}
 footer{border-top:1px solid var(--line);padding:38px 0;text-align:center;color:var(--muted)}
 footer a{color:var(--gold);font-weight:700}
+.dp{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 0 0 8px rgba(255,210,31,.16),0 26px 60px rgba(0,0,0,.6);display:block;margin:0 auto 24px}
+.sound{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--gold);color:#111;border:0;padding:13px 20px;border-radius:999px;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 16px 40px rgba(255,210,31,.35)}
 .reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.2,1)}
 .reveal.on{opacity:1;transform:none}
 @media(max-width:700px){.navlinks{display:none}.arena{grid-template-columns:1fr}.vs{margin:0 auto}.hero{padding-top:112px}section{padding:72px 0}}
@@ -117,6 +119,7 @@ footer a{color:var(--gold);font-weight:700}
 </div></nav>
 
 <header class="hero"><div class="wrap">
+<img class="dp" src="https://scontent.cdninstagram.com/v/t51.82787-19/572724144_17846955651595511_4330125495789301750_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=108&ig_cache_key=GLATIyL3fO8rtmc-APYvYkkyshc8bmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMyIn0%3D&_nc_ohc=6oOv7tQwBEIQ7kNvwHBoGlB&_nc_oc=Ado74rE8GWRc1oDtqAWKsww6z-ZqltIgrxu4ql_pDDbVhCditK7wK_paeMx6qvP78PjxLfMn_PSK_hk0b_ZOmX-Z&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=txD0dPESKZ9hh5HSINnh9A&_nc_ct=FQQlChUILDwVAhUCAAAA&oh=00_AQZz_4FlYj2toyWXOvm5ixEekoCSslnNGL5CggHw-f14kg&oe=6B3641C2" alt="AZAK Tamil Mindset profile picture">
 <span class="pill"><span class="dot"></span> Daily Tamil Mindset Reels</span>
 <h1><span class="stroke">AZAK</span><span class="gold">Tamil Mindset</span></h1>
 <p class="tag">Ore situation. Rendu mindset. <strong>Neenga endha type?</strong><br>Money. Discipline. Focus. Growth - daily, in simple Tanglish.</p>
@@ -175,6 +178,9 @@ footer a{color:var(--gold);font-weight:700}
 <a class="reel" href="https://www.instagram.com/reel/DhbtxdJu85V/"><div class="thumb"><div class="play">▶</div><small>Latest</small><h3>Phone Scroll vs Phone Use</h3></div><div class="body"><p>Ore phone. Rendu mindset. Scroll panna time pogum, use panna skill varum.</p></div></a>
 <a class="reel" href="https://www.instagram.com/reel/DhZGYexAh81/"><div class="thumb"><div class="play">▶</div><small>Popular</small><h3>Compare vs Avan Paadhai</h3></div><div class="body"><p>Aduthavan life paathu feel panradha, illa un paadhai-la nadakkuradha?</p></div></a>
 <a class="reel" href="https://www.instagram.com/reel/DhaRdFOPFGP/"><div class="thumb"><div class="play">▶</div><small>Comeback</small><h3>2026 Thappu vs 2027 Comeback</h3></div><div class="body"><p>Thappu lesson-a maarina, adhu dhaan comeback start.</p></div></a>
+<a class="reel" href="https://www.instagram.com/azak.trending_ai/"><div class="thumb"><div class="play">▶</div><small>Discipline</small><h3>Talent vs Consistency</h3></div><div class="body"><p>Talent start kudukum. Consistency dhaan finish kudukum.</p></div></a>
+<a class="reel" href="https://www.instagram.com/azak.trending_ai/"><div class="thumb"><div class="play">▶</div><small>Comeback</small><h3>Give Up vs Comeback</h3></div><div class="body"><p>Viduradhu easy. Thirumba varradhu dhaan perusu.</p></div></a>
+<a class="reel" href="https://www.instagram.com/azak.trending_ai/"><div class="thumb"><div class="play">▶</div><small>Money</small><h3>Salary Mattum Podhadhu</h3></div><div class="body"><p>Salary varum pogum. Saving dhaan nikum.</p></div></a>
 </div>
 </div></section>
 
@@ -202,14 +208,24 @@ footer a{color:var(--gold);font-weight:700}
 <p class="kicker">Final Question</p>
 <h2>Neenga <span>Endha Type?</span></h2>
 <p class="sub">Red-a, blue-va? Daily oru video, daily oru lesson. Follow AZAK Tamil Mindset.</p>
-<div class="cta"><a class="btn btn-gold" href="https://www.instagram.com/azak.trending_ai/">Follow @azak.trending_ai</a></div>
+<div class="cta"><a class="btn btn-gold" href="https://www.instagram.com/azak.trending_ai/">Follow @azak.trending_ai</a><a class="btn btn-ghost" href="https://ig.me/m/azak.trending_ai">Message on Instagram</a></div>
 </div></section>
 
 <footer><div class="wrap">
 <p><strong>AZAK Tamil Mindset</strong> by Ajai · <a href="https://www.instagram.com/azak.trending_ai/">Instagram</a> · <a href="https://www.youtube.com/@YTStyle-j9d">YouTube</a></p>
 <p>Money · Discipline · Growth</p>
 </div></footer>
+<button class="sound" id="soundBtn">🔊 Sound On</button>
 <script>
+let ac,timer,on=false;
+document.getElementById('soundBtn').onclick=function(){
+ if(on){clearInterval(timer);ac.close();on=false;this.textContent='🔊 Sound On';return}
+ ac=new (window.AudioContext||window.webkitAudioContext)();on=true;this.textContent='🔇 Sound Off';
+ const notes=[130.81,164.81,196,261.63];let i=0;
+ const play=()=>{const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=notes[i++%4];g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.9);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+1)};
+ play();timer=setInterval(play,950);
+};
+
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
